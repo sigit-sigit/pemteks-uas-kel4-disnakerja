@@ -1,0 +1,3 @@
+skenario,k_klaster,k_topik,chi2,dof,p_value,sel_harapan<5 (%),Cramers_V,NMI,ARI,kemurnian_rata2_klaster
+S1 TF-IDF+LSA,3,6,705.6,10,3.87e-145,0.0,0.772,0.494,0.333,0.524
+S2 Word2Vec (mean),3,6,671.6,10,7.74e-138,0.0,0.753,0.471,0.322,0.517

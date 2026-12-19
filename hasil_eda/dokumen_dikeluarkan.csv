@@ -1,0 +1,9 @@
+﻿doc_id,judul,perusahaan,alasan_dikeluarkan
+51,PT Tempo Scan Pacific Tbk,PT Tempo Scan Pacific Tbk,token < 10 setelah keputusan stopwords/kosakata
+215,PT Malindo Feedmill Tbk,PT Malindo Feedmill Tbk,token < 10 setelah keputusan stopwords/kosakata
+216,PT JAPFA Food Indonesia,PT JAPFA Food Indonesia,token < 10 setelah keputusan stopwords/kosakata
+309,PT Finusolprima Farma Internasional (a Kalbe Company),PT Finusolprima Farma Internasional (a Kalbe Company),token < 10 setelah keputusan stopwords/kosakata
+357,PT Eka Bogainti (HokBen),PT Eka Bogainti (HokBen),token < 10 setelah keputusan stopwords/kosakata
+372,PT Platinum Ceramics Industry,PT Platinum Ceramics Industry,token < 10 setelah keputusan stopwords/kosakata
+381,PT Union Sampoerna Triputra Persada,PT Union Sampoerna Triputra Persada,token < 10 setelah keputusan stopwords/kosakata
+384,INFO LOKER MANAGEMENT TRAINEE OKTOBER 2026,INFO LOKER MANAGEMENT TRAINEE OKTOBER 2026,token < 10 setelah keputusan stopwords/kosakata

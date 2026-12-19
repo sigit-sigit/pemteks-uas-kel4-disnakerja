@@ -1,0 +1,9 @@
+﻿,sebelum,sesudah
+dokumen,593,585
+kosakata,7220,4315
+token,79197,61860
+hapax,2874,0
+median_token/dok,74.0,58.0
+token_dok_<50,180,245
+% token dari 10 kata ber-df tertinggi,6.1,5.2
+10 kata ber-df tertinggi,"pengalaman, pendidikan, s1, baik, tahun, tempat, graduate, proses, fresh, laku","data, fresh_graduate, komunikasi, s1, management, paham, teknik, administrasi, skills, experience"

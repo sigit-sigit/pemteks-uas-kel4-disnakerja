@@ -1,0 +1,3 @@
+skenario,k,persen_klaster_terbesar,silhouette_ruang_sendiri,silhouette_di_TFIDF,silhouette_di_Word2Vec,NPMI_kata_khas,NMI_vs_jurusan,NMI_vs_pendidikan
+S1 TF-IDF+LSA,3,37.3,0.0797,0.0295,0.2744,0.2993,0.0251,0.0884
+S2 Word2Vec (mean),3,39.3,0.2962000072002411,0.0283,0.2962,0.2741,0.0316,0.1036
